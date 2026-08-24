@@ -3,20 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Découvrez les 5 Saboteurs Financiers</title>
+<title>Les 5 Saboteurs Financiers</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --kc-violet:#8D1E81;
-    --kc-rose:#E60F72;
     --kc-navy:#123859;
     --kc-white:#FFFFFF;
     --kc-mist:#F5F5F2;
-    --kc-line: rgba(18,56,89,0.14);
-    --kc-line-soft: rgba(18,56,89,0.08);
-    --kc-gradient: linear-gradient(90deg, var(--kc-violet), var(--kc-rose));
+    --kc-line:rgba(18,56,89,0.14);
+    --kc-line-soft:rgba(18,56,89,0.08);
   }
 
   *{ box-sizing:border-box; }
@@ -24,57 +22,21 @@
   html,body{
     margin:0;
     padding:0;
-    background:var(--kc-white);
+    background:transparent;
     color:var(--kc-navy);
     font-family:'Roboto', Arial, sans-serif;
     -webkit-font-smoothing:antialiased;
   }
 
-  h1,h2,.kc-display{
-    font-family:'Mulish', Arial, sans-serif;
-    font-weight:800;
-    letter-spacing:-0.01em;
-    margin:0;
-  }
-
   main{
-    display:flex;
-    justify-content:center;
-    padding:40px 24px 64px;
-  }
-
-  .kc-screen{
     width:100%;
-    max-width:620px;
+    margin:0;
+    padding:0 0 2px;
   }
-
-  .kc-intro-eyebrow{
-    font-family:'Mulish', Arial, sans-serif;
-    font-weight:700;
-    font-size:0.78rem;
-    letter-spacing:0.08em;
-    text-transform:uppercase;
-    color:var(--kc-rose);
-    margin-bottom:14px;
-  }
-
-  h1{
-    font-size:1.9rem;
-    line-height:1.2;
-    margin-bottom:16px;
-  }
-
-  .kc-intro p{
-    font-size:1rem;
-    line-height:1.65;
-    color:rgba(18,56,89,0.8);
-    margin:0 0 10px;
-  }
-
-  /* ---------- ACCORDIONS ---------- */
 
   .kc-accordion{
-    margin-top:32px;
+    width:100%;
+    margin:0;
   }
 
   .kc-accordion-item{
@@ -82,6 +44,11 @@
     border-radius:8px;
     margin-bottom:10px;
     overflow:hidden;
+    background:var(--kc-white);
+  }
+
+  .kc-accordion-item:last-child{
+    margin-bottom:0;
   }
 
   .kc-accordion-header{
@@ -101,20 +68,17 @@
     color:var(--kc-navy);
   }
 
-  .kc-accordion-header:hover{
-    background:var(--kc-mist);
-  }
+  .kc-accordion-header:hover{ background:var(--kc-mist); }
 
   .kc-accordion-chevron{
     flex-shrink:0;
-    width:18px; height:18px;
+    width:18px;
+    height:18px;
     transition:transform 0.2s ease;
     color:var(--kc-violet);
   }
 
-  .kc-accordion-item.open .kc-accordion-chevron{
-    transform:rotate(180deg);
-  }
+  .kc-accordion-item.open .kc-accordion-chevron{ transform:rotate(180deg); }
 
   .kc-accordion-body{
     display:none;
@@ -122,9 +86,7 @@
     border-top:1px solid var(--kc-line-soft);
   }
 
-  .kc-accordion-item.open .kc-accordion-body{
-    display:block;
-  }
+  .kc-accordion-item.open .kc-accordion-body{ display:block; }
 
   .kc-accordion-body p{
     font-size:0.94rem;
@@ -133,84 +95,17 @@
     margin:14px 0 0;
   }
 
-  .kc-accordion-priority{
-    font-weight:500;
-  }
+  .kc-accordion-priority{ font-weight:500; }
 
   .kc-accordion-devise{
     font-style:italic;
     color:var(--kc-violet);
   }
-
-  /* ---------- CTA FINAL ---------- */
-
-  .kc-declic-block{
-    margin-top:44px;
-    padding-top:32px;
-    border-top:1px solid var(--kc-line-soft);
-  }
-
-  .kc-declic-block h2{
-    font-size:1.2rem;
-    margin-bottom:10px;
-  }
-
-  .kc-declic-block p{
-    font-size:0.97rem;
-    line-height:1.6;
-    color:rgba(18,56,89,0.8);
-    margin:0 0 22px;
-  }
-
-  .kc-btn{
-    font-family:'Mulish', Arial, sans-serif;
-    font-weight:700;
-    font-size:0.95rem;
-    border:none;
-    border-radius:8px;
-    padding:15px 30px;
-    cursor:pointer;
-    display:inline-block;
-    text-decoration:none;
-    text-align:center;
-    transition:transform 0.15s ease, box-shadow 0.15s ease;
-  }
-
-  .kc-btn-primary{
-    background:var(--kc-gradient);
-    color:var(--kc-white);
-  }
-
-  .kc-btn-primary:hover{
-    transform:translateY(-1px);
-    box-shadow:0 6px 18px rgba(141,30,129,0.28);
-  }
-
-  @media (max-width: 560px){
-    main{ padding:28px 16px 56px; }
-    h1{ font-size:1.55rem; }
-  }
 </style>
 </head>
 <body>
 <main>
-  <div class="kc-screen">
-    <div class="kc-intro-eyebrow">Test des Saboteurs Financiers©</div>
-    <h1>Découvrez les 5 Saboteurs Financiers</h1>
-    <div class="kc-intro">
-      <p>Votre classement vous donne une première indication, mais votre Saboteur principal ne raconte pas toute l'histoire. Plusieurs peuvent intervenir dans vos décisions et vos comportements, parfois de façon très différente selon les situations.</p>
-      <p>Découvrez maintenant ce qui caractérise chacun d'eux.</p>
-    </div>
-
-    <div class="kc-accordion" id="kc-accordion"></div>
-
-    <div class="kc-declic-block">
-      <h2>Et dans votre business, concrètement ?</h2>
-      <p>Vous savez maintenant comment fonctionnent les 5 Saboteurs Financiers.</p>
-      <p>Le Déclic vous permet de partir de trois de vos propres comportements et d'observer ce qu'ils vous coûtent en argent, en temps et en encombrement mental.</p>
-      <a href="https://www.chenillepapillon.be/saboteurs-financiers-declic" class="kc-btn kc-btn-primary">Faire mon Déclic</a>
-    </div>
-  </div>
+  <div class="kc-accordion" id="kc-accordion"></div>
 </main>
 
 <script>
