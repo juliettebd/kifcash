@@ -410,10 +410,10 @@
   ];
 
   var CTA_CONFIG = {
-    title: "Vous avez eu le Déclic. Maintenant, vous pouvez aller plus loin.",
-    text: "Le Déclic vous a permis d'observer une situation, de mesurer ce qu'elle vous coûte et de voir jusqu'où ses conséquences peuvent déborder. Vous avez aussi commencé à repérer les Saboteurs Financiers qui pourraient intervenir. Kif'Cash, Déjouez vos Saboteurs Financiers vous accompagne pour repérer les mécanismes qui se reproduisent dans votre réalité, intervenir là où ils vous coûtent et les déjouer durablement.",
-    buttonLabel: "Poursuivre avec Kif'Cash",
-    url: "https://www.chenillepapillon.be/kifcash"
+    title: "Formation sur les Saboteurs Financiers©",
+    text: "Si cet exercice vous a donné envie d’aller plus loin, contactez-moi pour connaître les prochaines dates et les modalités d’inscription.",
+    buttonLabel: "Me contacter",
+    url: "mailto:juliette@chenillepapillon.be?subject=Formation%20Saboteurs%20Financiers"
   };
 
   var DECLIC_URL = "https://www.chenillepapillon.be/saboteurs-financiers-declic";
@@ -1342,7 +1342,7 @@
       "Mais chaque fois qu'un vieux réflexe arrête de décider à votre place, vous récupérez quelque chose. De l'argent, parfois. Du temps, souvent. Et surtout, plus de choix.",
       "Ce travail n'a pas vraiment de ligne d'arrivée. Votre business avance, vos ambitions aussi, et un nouveau palier réveille parfois un mécanisme qu'on croyait réglé.",
       "C'est aussi ce qui le rend gratifiant : vous voyez, concrètement, que vous ne réagissez plus aujourd'hui comme hier.",
-      "L'identifier seule, comme vous venez de le faire, c'est déjà un vrai pas. Le travailler accompagnée accélère le processus, et évite de tourner en rond sur les mêmes constats."
+      "La prochaine fois que cette situation se présente, essayez de changer une seule chose. Si vous avez tendance à proposer une remise avant même qu’on vous la demande, par exemple, annoncez votre prix… et laissez à votre client le temps de répondre."
     ].forEach(function(p){ screen.appendChild(el("p", {}, [txt(p)])); });
 
     screen.appendChild(navRow({ showPrev: true, onPrev: prev, onNext: next, nextLabel: "Continuer" }));
@@ -1350,7 +1350,7 @@
   }
 
   // ============================================================
-  // ÉCRAN 9 — CTA KIF'CASH
+  // ÉCRAN 9 — CONTACT FORMATION
   // ============================================================
 
   function renderCta(main){
@@ -1872,7 +1872,7 @@
     doc.line(marginX, y, pageWidth - marginX, y);
     y += 11;
 
-    // Bloc de continuité Kif'Cash
+    // Contact formation
     var ctaHeight = 49;
     if (y + ctaHeight > 256){
       addPage();
@@ -1886,15 +1886,15 @@
     doc.setFont("helvetica", "bold");
     doc.setFontSize(17);
     textColor(white);
-    doc.text("Kif'Cash", marginX + 7, y + 19);
+    doc.text(CTA_CONFIG.title, marginX + 7, y + 19);
 
     doc.setFont("helvetica", "normal");
     doc.setFontSize(8.3);
     textColor([218, 225, 231]);
-    var ctaCopy = doc.splitTextToSize("Déjouez vos Saboteurs Financiers pour repérer les mécanismes qui se reproduisent dans votre réalité, comprendre ce qui les entretient et commencer à agir autrement.", 107);
+    var ctaCopy = doc.splitTextToSize(CTA_CONFIG.text, 107);
     doc.text(ctaCopy, marginX + 7, y + 27);
 
-    drawCtaButton(pageWidth - marginX - 48, y + 20, 41, "Poursuivre avec Kif'Cash", CTA_CONFIG.url);
+    drawCtaButton(pageWidth - marginX - 48, y + 20, 41, CTA_CONFIG.buttonLabel, CTA_CONFIG.url);
     y += ctaHeight + 8;
 
     // Liens secondaires et contact
@@ -1954,4 +1954,5 @@
 })();
 </script>
 </body>
+</html>
 </html>
